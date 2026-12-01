@@ -1,0 +1,1 @@
+{"schema_version":1,"mainRepository":"breakthrough-india/cms-national-approval-test","chapters":[{"slug":"west-bengal","name":"West Bengal","repository":"breakthrough-india/cms-west-bengal-approval-test","enabled":true,"collections":["articles","news","events"],"editorOrigin":"https://pilot-west-bengal-editor.admin-breakthrough-india.pages.dev"}]}
